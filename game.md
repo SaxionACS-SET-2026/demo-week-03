@@ -1,1 +1,3 @@
-Game!
+# Game
+
+Game is cool!
